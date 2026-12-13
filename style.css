@@ -1,0 +1,90 @@
+Create a complete external CSS stylesheet for TAMU – MEET LOCAL.
+
+The stylesheet must work with the index.html file created for this project.
+
+DESIGN DIRECTION:
+
+Create a modern, premium, tropical and welcoming tourism marketplace inspired by Agoda and Trip.com, but with a unique Sabah local-community identity.
+
+BRAND IDENTITY:
+- Primary colour: Deep tropical forest green.
+- Secondary colour: Turquoise.
+- Background: Warm cream and off-white.
+- Accent: Natural golden yellow.
+- Text: Dark charcoal.
+- Overall appearance: Clean, elegant, trustworthy and travel-friendly.
+
+DESIGN REQUIREMENTS:
+
+1. Header:
+- Clean navigation bar.
+- TAMU branding.
+- Responsive navigation.
+- Attractive login and registration buttons.
+- Sticky header when scrolling.
+
+2. Hero:
+- Large background tourism photograph.
+- Beautiful typography.
+- Strong visual hierarchy.
+- Search interface with rounded corners.
+- Attractive call-to-action button.
+
+3. Destination cards:
+- Large photographs.
+- Rounded corners.
+- Location names.
+- Hover animations.
+- Responsive card layouts.
+
+4. Accommodation cards:
+- Image thumbnails.
+- Property names.
+- Locations.
+- Price display.
+- Contact or availability buttons.
+- Clean card shadows.
+
+5. Activities:
+- Attractive experience cards.
+- Category icons.
+- Image overlays where suitable.
+- Clear descriptions.
+
+6. Food and local products:
+- Image-based product cards.
+- Local business labels.
+- Attractive layouts.
+
+7. Business owner section:
+- Distinct background.
+- Clear call-to-action.
+- Professional appearance.
+
+8. Footer:
+- Dark green background.
+- Organised navigation columns.
+- Social media styling.
+
+9. Responsive design:
+- Desktop.
+- Tablet.
+- Mobile.
+- Mobile navigation support.
+
+10. Animations:
+- Smooth scrolling.
+- Subtle hover effects.
+- Smooth transitions.
+- Avoid excessive animations.
+
+TECHNICAL REQUIREMENTS:
+- Use CSS variables for brand colours.
+- Use Flexbox and CSS Grid.
+- Avoid unnecessary external CSS frameworks.
+- Ensure readable font sizes.
+- Use responsive media queries.
+- Keep code organised and commented.
+- Do not include HTML or JavaScript code.
+
+Return the complete style.css code only.
